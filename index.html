@@ -22,7 +22,7 @@ a:focus-visible{outline:4px solid #b35b00;outline-offset:4px}
 .book{display:grid;grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);gap:1.5rem;align-items:start}
 .cover{display:block;width:100%;height:auto;border-radius:8px}
 .actions{display:flex;flex-wrap:wrap;gap:.65rem}
-@media(max-width:600px){.book{grid-template-columns:1fr}}
+@media(max-width:600px){.book{grid-template-columns:1fr;gap:1rem}.cover{max-width:240px;margin-inline:auto}.actions{flex-direction:column}.actions .button{text-align:center}.card{padding:1rem}h2{overflow-wrap:break-word}}
 </style>
 </head>
 <body>
@@ -52,6 +52,11 @@ a:focus-visible{outline:4px solid #b35b00;outline-offset:4px}
 <p><strong>Gedruckt zum Verstehen. Digital zum Dranbleiben.</strong></p>
 <p>Der digitale Quellentresor ergänzt das Buch mit weiterführenden Informationen, Quellen und wichtigen Aktualisierungen.</p>
 <p><a href="quellentresor.html">Zum digitalen Quellentresor</a></p>
+</section>
+<section class="card" aria-labelledby="autor">
+<h2 id="autor">Über den Autor</h2>
+<p>Hinter dem Autorennamen F. E. Sigle steht ein pensionierter Schwabe aus Stuttgart, der sich selbst auf die Entdeckungsreise in die Welt der künstlichen Intelligenz gemacht hat.</p>
+<p>Sein Anliegen: KI verständlich machen, Berührungsängste abbauen und dabei Humor und gesunde Skepsis bewahren.</p>
 </section>
 <footer><p>© 2026 F. E. Sigle</p><p><a href="impressum.html#impressum">Impressum</a> · <a href="impressum.html#datenschutz">Datenschutz</a></p>
 </footer>
